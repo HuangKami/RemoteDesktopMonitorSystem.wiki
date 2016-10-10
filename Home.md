@@ -10,5 +10,6 @@ Emails：
 
 Roles：  
 1、Product Owner: 黄嘉明 
+
 2、ScrumMaster：陈磊、陈卓仕、刘建明    
 3、Team：黄嘉明、陈磊、陈卓仕、刘建明 
