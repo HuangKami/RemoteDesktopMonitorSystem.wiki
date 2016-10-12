@@ -20,9 +20,8 @@ Roles：
 
 
 ##Scrums
-
-Sprint 2，对所设计的APP的界面进行美工，完成大所有界面的开发，尽量能连上数据库。   
-Sprint 3，进一步完善APP的各方面基本功能，实现联网功能，基本实现APP的功能。
+[ScrumMeeting1](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)
+[ScrumMeeting2](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)
 
 ## Process description
 短时间开发一个app对于我们几个编程能力不行专业知识缺乏的人来说难度很大，在做这个食谱app的过程中，我们有在不断的学习，也有在不断地进步，不过还是由于我们的时间问题，导致我们的app暂时没能实现所有的功能，我们会努力的。
