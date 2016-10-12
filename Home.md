@@ -21,13 +21,5 @@ Roles：
 
 ##Scrums
 [ScrumMeeting1](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)    
-[ScrumMeeting2](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)
+[ScrumMeeting2](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting2)
 
-## Process description
-短时间开发一个app对于我们几个编程能力不行专业知识缺乏的人来说难度很大，在做这个食谱app的过程中，我们有在不断的学习，也有在不断地进步，不过还是由于我们的时间问题，导致我们的app暂时没能实现所有的功能，我们会努力的。
-
-## Communications
-面对面交流
-
-## Tools
-微信和Github  
