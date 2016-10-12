@@ -18,8 +18,6 @@ Roles：
 ## Product Backlog
 [Product Backlog](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/Product-Backlog) 
 
-## Architecture &Design
-[架构](http://yun.baidu.com/share/link?shareid=32423499&uk=2016563923)
 
 ##Scrums
 Sprint 1完成环境的配置以及对开发APP各方面知识的了解，大致的框架能有些了解；能做出一些基本的界面。   
