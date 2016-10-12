@@ -18,6 +18,8 @@ Roles：
 ## Product Backlog
 [Product Backlog](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/Product-Backlog) 
 
+## Architecture and Design
+![架构图](http://a3.qpic.cn/psb?/V13MvgHT1kNiVp/ErZ4LbBmUeeqS9SkBGE8vi*87YEFi79GSnHDnPEnIbE!/b/dHABAAAAAAAA&bo=oQKNAQAAAAAFAAw!&rf=viewer_4&t=5)
 
 ##Scrums
 [ScrumMeeting1](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)    
