@@ -5,4 +5,4 @@
 ![](http://a2.qpic.cn/psb?/V13MvgHT1kNiVp/PR8ZP*soMMZht0UYSluZ9HXDWDI.cRTZhgxKhLjP32A!/b/dAwBAAAAAAAA&bo=rAPKAQAAAAAFAEc!&rf=viewer_4&t=5)
 
 ##功能和优先级
-![](http://yun.baidu.com/disk/home#list/path=%2F/2.jpg)
+![](http://a2.qpic.cn/psb?/V13MvgHT1kNiVp/nrcNOPHx.GwXlROlp8drRfChCdX2GhhRxSqKjurs.oQ!/b/dAkBAAAAAAAA&bo=YgJ5AQAAAAAFADs!&rf=viewer_4&t=5)
