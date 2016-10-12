@@ -16,7 +16,7 @@ Roles：
 该系统软件主要是通过管理员用户通过网络对远程计算的桌面监控，视频演示，传送文件，远程开关机等，用户之间可以进行通话，举手示意等操作。该系统软件适用于教学管理系统等。
 
 ## Product Backlog
-[Product Backlog](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/Product-Backlog/_edit) 
+[Product Backlog](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/Product-Backlog) 
 
 ## Architecture &Design
 [架构](http://yun.baidu.com/share/link?shareid=32423499&uk=2016563923)
