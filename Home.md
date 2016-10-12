@@ -3,9 +3,9 @@
 ## Team 
 Emails：  
 1、黄嘉明：243313689@qq.com  
-2、陈卓仕：313748244@qq.com   
+2、陈卓仕：306381665@qq.com   
 3、刘建明：1420895766@qq.com  
-4、陈磊：
+4、陈磊：745512023@qq.com
 
 Roles：  
 1、Product Owner: 黄嘉明   
