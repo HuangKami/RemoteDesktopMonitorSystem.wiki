@@ -23,3 +23,7 @@ Roles：
 [ScrumMeeting1](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting1)    
 [ScrumMeeting2](https://github.com/HuangKami/RemoteDesktopMonitorSystem/wiki/ScrumMeeting2)
 
+## Tools
+* MyEclipse   
+* MySQL Query Browser
+* Github for windows
