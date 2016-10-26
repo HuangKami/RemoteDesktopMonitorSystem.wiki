@@ -5,4 +5,4 @@
 ![](http://a2.qpic.cn/psb?/V13MvgHT1kNiVp/PR8ZP*soMMZht0UYSluZ9HXDWDI.cRTZhgxKhLjP32A!/b/dAwBAAAAAAAA&bo=rAPKAQAAAAAFAEc!&rf=viewer_4&t=5)
 
 ##功能和优先级
-![](http://a2.qpic.cn/psb?/V13MvgHT1kNiVp/nrcNOPHx.GwXlROlp8drRfChCdX2GhhRxSqKjurs.oQ!/b/dAkBAAAAAAAA&bo=YgJ5AQAAAAAFADs!&rf=viewer_4&t=5)
+![](http://pan.baidu.com/s/1qYjJkxY)
